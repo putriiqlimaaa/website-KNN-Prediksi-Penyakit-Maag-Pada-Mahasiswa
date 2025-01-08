@@ -1,0 +1,143 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background: #f0f0f0;
+}
+
+header {
+    background: linear-gradient(to right, #e859c9, #42a6e4);
+    color: white;
+    text-align: center;
+    padding: 5px 0;
+    border-bottom: 1px solid #ffffff;
+}
+
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    background: linear-gradient(to right, #e859c9, #42a6e4);
+}
+
+nav ul li {
+    margin: 10px;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: 0.5s ease;
+}
+
+nav ul li a:hover,
+nav ul li a.active {
+    background-color: #e859c9;
+}
+
+.container {
+    width: auto;
+    height: auto;
+    margin: 20px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+}
+
+.breadcrumb {
+    background-color: #e5eef9;
+    padding: 10px 20px;
+    border-radius: 10px;
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+.breadcrumb h4 {
+    margin: 0;
+    font-size: 22px;
+    font-family: Arial, sans-serif;
+    color: #1c1b1b;
+}
+
+.table {
+    width: 100%;
+    margin-bottom: 20px;
+    border-collapse: collapse;
+}
+
+.table th,
+.table td {
+    padding: 12px 15px;
+    text-align: center;
+    border: 1px solid #ddd;
+}
+
+.table thead {
+    background-color: #d87eca;
+    color: white;
+}
+
+
+.btn {
+    text-align: center;
+    padding: 10px 10px;
+    margin: auto;
+    background-color: #6c9cf0;
+    color: white;
+    text-decoration: none;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+.btn:hover {
+    background-color: #0070b8;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+}
+
+.btn-danger:hover {
+    background-color: #f50707;
+}
+
+.btn-success {
+    background-color: #28a745;
+    margin-right: 10px;
+}
+
+.btn + hr {
+    margin-top: 20px; 
+}
+
+
+.form-group {
+    margin-bottom: 15px;
+}
+
+label {
+    font-size: 16px;
+    color: #333;
+    margin-bottom: 5px;
+    display: block;
+}
+
+.form-control {
+    width: 50%;
+    padding: 10px;
+    font-size: 16px;
+    border: 2px solid #333; /* border dengan warna biru */
+    border-radius: 5px;
+    background-color: #f9f9f9;
+    color: #333;
+    transition: border-color 0.3s ease; /* transisi ketika fokus */
+}
+
+
+
+
