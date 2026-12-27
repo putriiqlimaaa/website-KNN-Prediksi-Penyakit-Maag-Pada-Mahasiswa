@@ -35,10 +35,10 @@ Metode KNN digunakan untuk mengklasifikasikan tingkat risiko penyakit maag berda
 ## Screenshots
 
 ### Halaman Login
-![Login](screenshots/login.png)
+<img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b86b97193246b11c202de4722d44201d61bee571/Halaman%20Login.png?raw=true" width="600">
 
 ### Dashboard Admin
-![Dashboard](screenshots/dashboard.png)
+<img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b86b97193246b11c202de4722d44201d61bee571/Home.png?raw=true" width="600">
 
 ## Instalasi dan Menjalankan Aplikasi
 
