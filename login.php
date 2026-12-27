@@ -3,40 +3,36 @@ session_start();
 include_once('connection.php');
 
 if (isset($_POST['login'])) {
+    $emailInput = trim($_POST['email'] ?? '');
+    $passwordInput = $_POST['password'] ?? '';
 
-    $email = $_POST['email'];
-    $password = md5($_POST['password']);
-
-    $sql = "SELECT * FROM `tbl_akun` WHERE `email`='$email' AND `password`='$password'";
-    $result = mysqli_query($conn, $sql);
-
-    if (empty($_POST['email']) && empty($_POST['password'])) {
+    if ($emailInput === '' && $passwordInput === '') {
         echo "<script>alert('Please Fill email and Password');</script>";
         exit;
-    } elseif (empty($_POST['password'])) {
+    } elseif ($passwordInput === '') {
         echo "<script>alert('Please Fill Password');</script>";
         exit;
-    } elseif (empty($_POST['email'])) {
-        echo "<script>alert('Please Fill Email);</script>";
+    } elseif ($emailInput === '') {
+        echo "<script>alert('Please Fill Email');</script>";
         exit;
-    } else {
-        if (mysqli_num_rows($result) > 0) {
-            $row = mysqli_fetch_array($result);
-            $name = $row['name'];
-            $email = $row['email'];
-            $password = $row['password'];
-
-
-            if ($email == $email && $password == $password) {
-                $_SESSION['name'] = $name;
-                $_SESSION['email'] = $email;
-                $_SESSION['password'] = $password;
-                header('Location:../Web metode knn/admin/index.php');
-            }
-        } else {
-            echo "<script>alert('Invalid email or Password');</script>";
-            exit;
-        }
     }
 
+    $passwordHash = md5($passwordInput);
+
+    $stmt = mysqli_prepare($conn, "SELECT `name`, `email`, `password` FROM `tbl_akun` WHERE `email` = ? AND `password` = ? LIMIT 1");
+    mysqli_stmt_bind_param($stmt, "ss", $emailInput, $passwordHash);
+    mysqli_stmt_execute($stmt);
+    $result = mysqli_stmt_get_result($stmt);
+
+    if ($result && mysqli_num_rows($result) > 0) {
+        $row = mysqli_fetch_assoc($result);
+        $_SESSION['name'] = $row['name'];
+        $_SESSION['email'] = $row['email'];
+
+        header('Location: admin/index.php');
+        exit;
+    } else {
+        echo "<script>alert('Invalid email or Password');</script>";
+        exit;
+    }
 }
