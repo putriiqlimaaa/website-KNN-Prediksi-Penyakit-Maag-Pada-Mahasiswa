@@ -40,7 +40,7 @@ Metode KNN digunakan untuk mengklasifikasikan tingkat risiko penyakit maag berda
 ### Dashboard Admin
 <img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b86b97193246b11c202de4722d44201d61bee571/Home.png?raw=true" width="600">
 
-## Instalasi dan Menjalankan Aplikasi
+## Instalasi dan Menjalankan Website
 
 1. Clone repository:
 
@@ -65,7 +65,7 @@ Metode KNN digunakan untuk mengklasifikasikan tingkat risiko penyakit maag berda
 7. Buka aplikasi melalui browser:
 
    ```text
-   http://localhost/
+   http://localhost/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/
    ```
 
 ## Struktur Project
@@ -85,6 +85,9 @@ website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/
 ├── web_metode_knn.sql
 └── README.md
 ```
+
+
+*Struktur direktori dapat berkembang sesuai penambahan fitur aplikasi.*
 
 ## Developer
 
