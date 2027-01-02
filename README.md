@@ -33,12 +33,22 @@ Metode KNN digunakan untuk mengklasifikasikan tingkat risiko penyakit maag berda
 - XAMPP
 
 ## Screenshots
-
-### Halaman Login
-<img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b86b97193246b11c202de4722d44201d61bee571/Halaman%20Login.png?raw=true" width="600">
-
-### Dashboard Admin
-<img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b86b97193246b11c202de4722d44201d61bee571/Home.png?raw=true" width="600">
+<table>
+  <tr>
+    <td><img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b0bbac48216dfbb55ae3c021c2041b0893af49af/assets/css/knn_1.png?raw=true" width="250"></td>
+    <td><img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b0bbac48216dfbb55ae3c021c2041b0893af49af/assets/css/knn_2.png?raw=true" width="250"></td>
+    <td><img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b0bbac48216dfbb55ae3c021c2041b0893af49af/assets/css/knn_3.png?raw=true" width="250"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b0bbac48216dfbb55ae3c021c2041b0893af49af/assets/css/knn_4.png?raw=true" width="250"></td>
+    <td><img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b0bbac48216dfbb55ae3c021c2041b0893af49af/assets/css/knn_5.png?raw=true" width="250"></td>
+    <td><img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b0bbac48216dfbb55ae3c021c2041b0893af49af/assets/css/knn_6.png?raw=true" width="250"></td>
+  </tr>
+  <tr>
+    <td><img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b0bbac48216dfbb55ae3c021c2041b0893af49af/assets/css/knn_7.png?raw=true" width="250"></td>
+    <td><img src="https://github.com/putriiqlimaaa/website-KNN-Prediksi-Penyakit-Maag-Pada-Mahasiswa/blob/b0bbac48216dfbb55ae3c021c2041b0893af49af/assets/css/knn_8.png?raw=true" width="250"></td>
+  </tr>
+</table>
 
 ## Instalasi dan Menjalankan Website
 
